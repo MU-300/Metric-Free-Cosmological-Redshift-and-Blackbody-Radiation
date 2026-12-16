@@ -14,7 +14,7 @@
 ---
 
 ## 1. Elimination of Human Metrics & Structure of the $P_1 \to P_2$ Rim
-## 1. 人間計量の排除と観測外縁（$P_1 \to P_2$ 境界）の幾何学構造
+## 1. 人間計量の排除と観測外縁（ $P_1 \to P_2$  境界）の幾何学構造
 
 **[English]** In standard cosmology, "color" (wavelength $\lambda$ , frequency $\nu$ ) and "temperature" ( $T$ ) are treated as primary physical observables on an expanding metric manifold. Within **Principal Ideal Cosmology**, all human-defined metrics are excluded from the axioms:
 
@@ -31,7 +31,7 @@
 ---
 
 ## 2. Geometric Derivation of Metric-Free Exponential Redshift
-## 2. 非計量・指数関数的赤方偏移（$1 + z = \exp(\alpha_H N)$）の導出
+## 2. 非計量・指数関数的赤方偏移（ $1 + z = \exp(\alpha_H N)$ ）の導出
 
 **[English]** Because discrete phase intervals are imprinted onto a geometrically contracted rim at projection depth step $N$, unwinding (stretching) this contracted rim onto the observer's flat reference screen elongates every recorded interval without requiring metric space expansion. With single-step golden-ratio projection contraction rate $\alpha_H = \frac{1}{4}\ln\phi$ (where $\phi = \frac{1+\sqrt{5}}{2}$ ), the flat-screen stretch factor obeys:
 
